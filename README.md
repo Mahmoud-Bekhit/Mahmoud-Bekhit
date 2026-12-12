@@ -48,8 +48,8 @@ My work ranges from checking whether a photo shows a leaf before predicting dise
 ## GitHub Activity
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mahmoud-Bekhit&amp;theme=tokyonight" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Mahmoud-Bekhit&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mahmoud-Bekhit&amp;theme=tokyonight" alt="GitHub statistics" />
+  <img width="58.5%" src="https://streak-stats.demolab.com?user=Mahmoud-Bekhit&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ## Contribution Snake
